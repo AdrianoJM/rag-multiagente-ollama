@@ -1,0 +1,24 @@
+# Core LlamaIndex
+llama-index
+llama-index-core
+
+# LLM & Embeddings
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+
+# Vector Store
+llama-index-vector-stores-chroma
+chromadb
+
+# Document Loading
+llama-index-readers-file
+pymupdf
+
+# Evaluation with Ragas
+ragas
+datasets
+langchain-community 
+
+# Utilities
+python-dateutil 
+pandas  
